@@ -191,7 +191,7 @@ The implementation satisfies all three requirements specified in the assignment.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/88priyanka/AccuKnox-Django-Assignment.git
 cd AccuKnox_Django_Assignment
 ```
 
